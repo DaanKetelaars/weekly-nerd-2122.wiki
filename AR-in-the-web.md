@@ -12,10 +12,11 @@ Well, how can we use this technology in our projects? Well our friends from Appl
 
 If you know use this code in your HTML and click the link on your phone or tablet, a new screen will appear. There you can play around with the object in AR. As you can see this code is just a simple anchor tag, with a img tag as fallback. You only need to add the rel=“ar” to your anchor tag. To be honest, this of course the basics, but a good start to do something cool on your website.
 
-```
+```html
 <a href="https://developer.apple.com/augmented-reality/quick-look/models/drummertoy/toy_drummer.usdz" rel="ar" target="_blank"><img     src="https://developer.apple.com/augmented-reality/quick-look/models/drummertoy/drummertoy.jpg" srcset="https://developer.apple.com/augmented-reality/quick-look/models/drummertoy/drummertoy_2x.jpg" alt="" /></a>
 ```
-<img src="https://github.com/DaanKetelaars/weekly-nerd-2122/blob/master/ar-example.mp4" alt="live code example"/>
+
+<img src="" alt="ar example live" />
 
 Have a look at Apple’s developer page about AR, here you find way more information: https://developer.apple.com/augmented-reality/
 Apple is really working hard on AR, VR and 3D in the web. 
