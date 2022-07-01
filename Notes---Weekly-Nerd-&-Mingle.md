@@ -64,3 +64,32 @@ Hierin staan al mijn aantekeningen van de weekly mingle en nerd.
 - steve krug don’t make me think
 - maak tekst zo leesbaar mogelijk
 - zorg voor rust en overzicht
+
+
+# Weekly Mingle
+## 01 - DEPT
+- veel feesten, heel veel
+- groot bedrijf
+- zebra
+- Maken gebruik van React/Next, maar ook wel van Nunchucks en express
+- Erg uitgebreide components, veel code voor een button component
+- Relaxte sfeer
+## 02 - VOORHOEDE
+- Atoms -> molecules -> organisms -> templates -> pages
+- Design systems
+- IBM design system
+- Declan
+- Design systems voor code
+## 03 - BUILD IN AMSTERDAM
+- Wat kleinere bedrijf
+- Hele relaxte sfeer en een mooie plek
+- Awards die zij binnen slepen is meer marketing gericht
+- Een smooth en simpele vanilla JS animatie maken
+- getboundingclientrect, intersection observer
+- Uit tekenen van je animaties
+- Animaties kunnen toch best wiskundig zijn en complex, overzicht is hier belangrijk in
+## 04 - LABEL A
+- Chille gasten
+- Ook een leuke plek, in het schaakmuseum
+- Typescript workshop, wat kan je er mee en wat is het
+
