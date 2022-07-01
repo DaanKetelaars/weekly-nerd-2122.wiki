@@ -2,9 +2,10 @@
 “TypeScript is JavaScript with syntax for types”. TypeScript, it’s all around you if you develop in JavaScript. In this article I will do some research on this highly popular programming language.
 
 
-**Some handy articles and information if you want to learn more about TypeScript.**
-TS Docs: https://www.typescriptlang.org/
-More about TS: https://www.typescriptlang.org/
+Some handy articles and information if you want to learn more about TypeScript.
+<br/>
+**TS Docs:** https://www.typescriptlang.org/<br/>
+**More about TS:** https://www.typescriptlang.org/<br/>
 
 
 
