@@ -16,7 +16,7 @@ If you know use this code in your HTML and click the link on your phone or table
 <a href="https://developer.apple.com/augmented-reality/quick-look/models/drummertoy/toy_drummer.usdz" rel="ar" target="_blank"><img     src="https://developer.apple.com/augmented-reality/quick-look/models/drummertoy/drummertoy.jpg" srcset="https://developer.apple.com/augmented-reality/quick-look/models/drummertoy/drummertoy_2x.jpg" alt="" /></a>
 ```
 
-<img src="" alt="ar example live" />
+<img src="https://github.com/DaanKetelaars/weekly-nerd-2122/blob/master/ar-example.gif" alt="ar example live" />
 
 Have a look at Apple’s developer page about AR, here you find way more information: https://developer.apple.com/augmented-reality/
 Apple is really working hard on AR, VR and 3D in the web. 
